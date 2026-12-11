@@ -200,3 +200,23 @@ with the league average. Data: snapshot of the first 8 games (Understat was offl
 they have easier schedules partly by construction, since a team never plays itself.
 
 **Next (Session 8):** the remaining schedule: who has the hardest run-in from here?
+
+- **Check-in (11 Dec 2026):** How did the 13 October projections do, 8 games later?
+
+**Method:** Recovered the points-per-game rate each method used on 13 October (after 6 games),
+projected the points each team would gain over the next 8 games, and compared with what
+actually happened (MAE). v2 (K = 20) was applied retroactively to the same 13 October data.
+
+![Check-in](check_in_2026-12-11.png)
+
+| Method | MAE (points over 8 games) | vs table pace |
+|---|---|---|
+| Table pace | 5.48 | — |
+| v1: xPts (published 13 Oct) | 4.30 | −22% |
+| v2: xPts + last season | 3.41 | −38% |
+
+- The published projection (v1) beat the league table by about 22%.
+- v2 cut the error by a further ~21%, close to the ~20% the Session 6 backtest predicted.
+- Only v1 was published on 13 October; v2 was built afterwards, with K chosen on past seasons,
+  not on this season's results.
+- 20 teams over 8 games is a small sample: encouraging, not conclusive.
