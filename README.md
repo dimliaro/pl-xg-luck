@@ -181,3 +181,22 @@ are played. v2 now uses K = 20.
 
 Note: MAE falls later in the season for every method simply because fewer games remain,
 so values are only comparable within the same row.
+
+- **Session 7:** Strength of schedule: were some teams helped or hurt by who they've played?
+
+**Method:** Paired every match's home and away rows (same date, mirrored xG/xGA) to find each
+team's opponent. Each team's strength was measured with the Model v2 blended xPts rate (K = 20).
+A team's strength of schedule is the average strength of the opponents it has faced, compared
+with the league average. Data: snapshot of the first 8 games (Understat was offline at the time).
+
+**Findings:**
+- Hardest schedules so far: Sunderland and Aston Villa. Easiest: Fulham and Manchester City.
+- The effect is small: the gap between the easiest and hardest schedules is only about 2 xPts
+  over 8 games. So far, luck has mattered more than schedule.
+- Aston Villa's results were not inflated by easy opponents: it faced the second-hardest
+  schedule, including Arsenal and Man City.
+
+**Limitations:** Home advantage is ignored (only *who*, not *where*). Strong teams look like
+they have easier schedules partly by construction, since a team never plays itself.
+
+**Next (Session 8):** the remaining schedule: who has the hardest run-in from here?
